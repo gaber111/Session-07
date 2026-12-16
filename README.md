@@ -1,4 +1,3 @@
-# Session-07
 # Session 07 – CSS Practice Project
 
 A beginner-friendly practice project designed to apply different CSS properties used to style HTML elements, control backgrounds, customize text, and manage element dimensions.
