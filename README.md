@@ -6,6 +6,8 @@ The main goal is to understand how CSS properties work, explore their available 
 
 ---
 
+🔗 **Live demo:** [https://gaber111.github.io/Session-07/](https://gaber111.github.io/Session-07/)
+
 ## 📌 Project Overview
 
 This project uses HTML to create a simple webpage containing headings and text elements, while CSS is used to control their appearance and layout.
